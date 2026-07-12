@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      form {
+        width: 50%;
+        border: 1px solid;
+        margin: auto;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 2px 2px 5px;
+        /* box-sizing:border-box; */
+      }
+      .input {
+        display: block;
+        width: 100%;
+        padding: 8px;
+        border-radius: 5px;
+        box-sizing: border-box;
+        border: 1px solid yellow;
+        color: yellow;
+      }
+      .group {
+        margin-bottom: 15px;
+      }
+      #login:hover {
+        display: block;
+        width: 100%;
+        padding: 8px;
+        border-radius: 5px;
+        box-sizing: border-box;
+        border: 1px;
+        background-color: rgb(255, 0, 0);
+        color: black;
+        box-shadow: 1px 2px 5px;
+      }
+      #login{display: block;
+        width: 100%;
+        padding: 8px;
+        border-radius: 5px;
+        box-sizing: border-box;
+        border: 1px;
+        background-color: green;
+        color: lightgreen;
+
+      }
+    </style>
+  </head>
+  <body>
+    <form action="">
+      <h1>Login Form</h1>
+      <div class="group">
+        <label for="">email</label>
+        <input type="text" placeholder="enter email" /><br />
+      </div>
+      <div class="group">
+        <label for="">password</label>
+        <input type="password" placeholder="password" />
+      </div>
+      <input type="submit" id="login" value="login" />
+    </form>
+  </body>
+</html>
